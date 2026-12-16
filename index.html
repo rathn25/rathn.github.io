@@ -1,11 +1,456 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+
+    <title>Nicholas Rath | Aerospace Engineering Portfolio</title>
+
+    <meta name="description" content="Nicholas Rath's aerospace engineering portfolio featuring aircraft design, computational fluid dynamics, MATLAB simulations, and CAD projects.">
+
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-    Portfolio for my projects and experience as an aerospace engineer. This website shows my work with Matlab, Python, as well as my experience with aerospace engineering and my work on various projects. It also includes a section for my resume and contact information.
+
+    <!-- NAVIGATION -->
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">NR<span>.</span></a>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#resume">Resume</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+
+        <div class="hero-content">
+
+            <p class="eyebrow">AEROSPACE ENGINEERING</p>
+
+            <h1>Nicholas Rath</h1>
+
+            <h2>Engineering Ideas Into Reality.</h2>
+
+            <p class="intro">
+                Aerospace Engineering student at Embry-Riddle
+                Aeronautical University with interests in aircraft
+                design, computational fluid dynamics, CAD modeling,
+                and engineering analysis.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="btn primary">
+                    View My Projects
+                </a>
+
+                <a href="#about" class="btn secondary">
+                    About Me
+                </a>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="section">
+
+        <p class="eyebrow">INTRODUCTION</p>
+
+        <h2>About Me</h2>
+
+        <p class="section-description">
+            I am an Aerospace Engineering student at Embry-Riddle
+            Aeronautical University with a strong interest in aircraft
+            design, computational analysis, CAD modeling, and
+            engineering problem-solving.
+
+            I enjoy applying engineering principles to practical
+            design challenges and developing solutions through
+            technical analysis, programming, and hands-on experience.
+        </p>
+
+        <div class="about-highlights">
+
+            <div class="highlight-card">
+                <h3>Education</h3>
+                <p>Embry-Riddle Aeronautical University</p>
+                <span>Aerospace Engineering</span>
+            </div>
+
+            <div class="highlight-card">
+                <h3>Technical Focus</h3>
+                <p>Aircraft Design & Aerodynamics</p>
+                <span>CAD | CFD | Engineering Analysis</span>
+            </div>
+
+            <div class="highlight-card">
+                <h3>Programming</h3>
+                <p>MATLAB & Python</p>
+                <span>Simulation | Computational Methods</span>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="section">
+
+        <p class="eyebrow">MY WORK</p>
+
+        <h2>Engineering Projects</h2>
+
+        <p class="section-description">
+            Selected engineering projects demonstrating technical
+            design, computational analysis, and practical
+            problem-solving.
+        </p>
+
+        <div class="project-grid">
+
+
+            <!-- FEATURED MATLAB AIRFOIL PROJECT -->
+            <div class="project-card featured-project">
+
+                <p class="project-type">
+                    FEATURED PROJECT / COMPUTATIONAL FLUID DYNAMICS
+                </p>
+
+                <h3>2D Airfoil Flow Simulation</h3>
+
+                <p>
+                    Developed an interactive MATLAB simulation using
+                    the Lattice Boltzmann Method (D2Q9) to model
+                    airflow around NACA airfoil geometries.
+
+                    The simulation incorporates numerical flow
+                    modeling, turbulence treatment, tracer particles,
+                    and aerodynamic force calculations.
+                </p>
+
+
+                <!-- SIMULATION IMAGES -->
+                <div class="simulation-gallery">
+
+                    <figure>
+                        <img
+                            src="airfoil-vorticity.png"
+                            alt="MATLAB vorticity simulation around a NACA 4512 airfoil"
+                        >
+
+                        <figcaption>
+                            Vorticity visualization
+                            <br>
+                            NACA 4512 | 8.8° angle of attack
+                        </figcaption>
+                    </figure>
+
+
+                    <figure>
+                        <img
+                            src="airfoil-velocity.png"
+                            alt="MATLAB velocity simulation around a NACA 0016 airfoil"
+                        >
+
+                        <figcaption>
+                            Velocity magnitude visualization
+                            <br>
+                            NACA 0016 | 0° angle of attack
+                        </figcaption>
+                    </figure>
+
+                </div>
+
+
+                <!-- PROJECT FEATURES -->
+                <h4 class="subheading">Technical Implementation</h4>
+
+                <ul class="project-details">
+                    <li>D2Q9 Lattice Boltzmann Method</li>
+                    <li>BGK collision model</li>
+                    <li>Smagorinsky Large Eddy Simulation (LES)</li>
+                    <li>1,500 advected tracer particles</li>
+                    <li>Interactive Reynolds number adjustment</li>
+                    <li>Adjustable airflow velocity and angle of attack</li>
+                    <li>NACA 4-digit and supported 5-digit airfoil generation</li>
+                    <li>Lift and drag coefficient calculations</li>
+                    <li>Velocity, vorticity, and pressure visualization</li>
+                </ul>
+
+
+                <!-- RESULTS -->
+                <h4 class="subheading">Simulation Results</h4>
+
+                <div class="results-grid">
+
+                    <div class="result-box">
+                        <span class="result-label">NACA 4512</span>
+                        <strong>1.132</strong>
+                        <span>Lift Coefficient (CL)</span>
+                    </div>
+
+                    <div class="result-box">
+                        <span class="result-label">NACA 4512</span>
+                        <strong>0.2655</strong>
+                        <span>Drag Coefficient (CD)</span>
+                    </div>
+
+                    <div class="result-box">
+                        <span class="result-label">NACA 0016</span>
+                        <strong>0.018</strong>
+                        <span>Lift Coefficient (CL)</span>
+                    </div>
+
+                    <div class="result-box">
+                        <span class="result-label">NACA 0016</span>
+                        <strong>0.1017</strong>
+                        <span>Drag Coefficient (CD)</span>
+                    </div>
+
+                </div>
+
+                <p class="results-note">
+                    Results shown are individual simulation snapshots
+                    at different airfoil configurations and operating
+                    conditions. They are not a controlled comparison.
+                    High-Reynolds-number force predictions are
+                    qualitative due to the simulation's modest grid
+                    resolution.
+                </p>
+
+
+                <div class="project-footer">
+
+                    <span>
+                        MATLAB | CFD | Aerodynamics | Numerical Methods
+                    </span>
+
+                    <a
+                        href="projects/airfoil_lbm.m"
+                        class="project-link"
+                        download
+                    >
+                        Download MATLAB Source →
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- AIRCRAFT DESIGN PROJECT -->
+            <div class="project-card">
+
+                <p class="project-type">AIRCRAFT DESIGN</p>
+
+                <h3>Aircraft Design Project</h3>
+
+                <p>
+                    Designed an aircraft to satisfy customer mission
+                    requirements, including the transportation of
+                    four satellites and five people over a mission
+                    distance of 1,125 nautical miles.
+                </p>
+
+                <h4 class="subheading">Project Focus</h4>
+
+                <ul class="project-details">
+                    <li>Aircraft configuration and design</li>
+                    <li>Customer requirement analysis</li>
+                    <li>Mission performance considerations</li>
+                    <li>Formal customer presentation</li>
+                </ul>
+
+                <div class="project-footer">
+                    <span>
+                        Aircraft Design | Performance Analysis
+                    </span>
+                </div>
+
+            </div>
+
+
+            <!-- MECHANICAL PENCIL PROJECT -->
+            <div class="project-card">
+
+                <p class="project-type">CAD / PRODUCT DESIGN</p>
+
+                <h3>Mechanical Pencil Design</h3>
+
+                <p>
+                    Developed a mechanical pencil design using
+                    computer-aided design tools, focusing on
+                    improving usability and reducing the effort
+                    required during operation.
+                </p>
+
+                <h4 class="subheading">Project Focus</h4>
+
+                <ul class="project-details">
+                    <li>3D CAD modeling</li>
+                    <li>Mechanical component design</li>
+                    <li>Design optimization</li>
+                    <li>Product usability</li>
+                </ul>
+
+                <div class="project-footer">
+                    <span>CATIA | Mechanical Design</span>
+                </div>
+
+            </div>
+
+
+            <!-- ENGINEERING PROGRAMMING -->
+            <div class="project-card">
+
+                <p class="project-type">COMPUTATIONAL ENGINEERING</p>
+
+                <h3>Engineering Programming</h3>
+
+                <p>
+                    Applied programming to engineering calculations,
+                    numerical problem-solving, and technical data
+                    analysis through coursework and engineering
+                    projects.
+                </p>
+
+                <h4 class="subheading">Technical Tools</h4>
+
+                <ul class="project-details">
+                    <li>MATLAB programming</li>
+                    <li>Python programming</li>
+                    <li>Engineering calculations</li>
+                    <li>Data processing and analysis</li>
+                </ul>
+
+                <div class="project-footer">
+                    <span>MATLAB | Python</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SKILLS SECTION -->
+    <section id="skills" class="section">
+
+        <p class="eyebrow">TECHNICAL BACKGROUND</p>
+
+        <h2>Technical Skills</h2>
+
+        <p class="section-description">
+            Software, engineering tools, and hands-on technical
+            experience.
+        </p>
+
+        <div class="skills-grid">
+
+            <div>CATIA</div>
+            <div>Autodesk Inventor</div>
+            <div>AutoCAD</div>
+            <div>Revit</div>
+            <div>MATLAB</div>
+            <div>Python</div>
+            <div>ArcGIS Online</div>
+            <div>Microsoft Excel</div>
+            <div>Microsoft PowerPoint</div>
+            <div>Stick Welding</div>
+            <div>MIG Welding</div>
+
+        </div>
+
+    </section>
+
+
+    <!-- EXPERIENCE SECTION -->
+    <section id="experience" class="section">
+
+        <p class="eyebrow">PROFESSIONAL BACKGROUND</p>
+
+        <h2>Experience</h2>
+
+        <div class="experience-card">
+
+            <div class="experience-heading">
+                <div>
+                    <h3>Youth Sports Umpire</h3>
+                    <p>Southwestern Youth Association</p>
+                </div>
+
+                <span class="experience-date">2018 – 2025</span>
+            </div>
+
+            <ul class="project-details">
+                <li>Served in lead and secondary crew positions.</li>
+                <li>Trained and mentored new umpires.</li>
+                <li>Coordinated game operations and officiating responsibilities.</li>
+                <li>Developed leadership, communication, and decision-making skills.</li>
+            </ul>
+
+        </div>
+
+    </section>
+
+
+    <!-- RESUME AND CONTACT -->
+    <section id="resume" class="section">
+
+        <p class="eyebrow">GET IN TOUCH</p>
+
+        <h2>Resume & Contact</h2>
+
+        <p class="section-description">
+            Interested in connecting regarding aerospace engineering
+            opportunities, technical projects, and professional
+            development.
+        </p>
+
+        <div class="contact-buttons">
+
+            <a href="resume.pdf" class="btn primary" target="_blank">
+                View Resume
+            </a>
+
+            <!-- Replace with your actual email address -->
+            <a href="mailto:YOUR_EMAIL_HERE" class="btn secondary">
+                Contact Me
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>
+            © 2026 Nicholas Rath |
+            Aerospace Engineering Portfolio
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
 </body>
 </html>

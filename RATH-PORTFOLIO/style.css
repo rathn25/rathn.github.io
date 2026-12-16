@@ -1,0 +1,640 @@
+
+/* =========================================
+   GENERAL SETTINGS
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0b1120;
+    color: #f1f5f9;
+    line-height: 1.7;
+}
+
+a {
+    transition: 0.3s ease;
+}
+
+section {
+    scroll-margin-top: 80px;
+}
+
+
+/* =========================================
+   NAVIGATION
+========================================= */
+
+header {
+    background: #101a2d;
+    padding: 20px 8%;
+    border-bottom: 1px solid #24334a;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #38a5ff;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #cbd5e1;
+    font-size: 14px;
+}
+
+.nav-links a:hover {
+    color: #38a5ff;
+}
+
+
+/* =========================================
+   HERO SECTION
+========================================= */
+
+.hero {
+    min-height: 75vh;
+    display: flex;
+    align-items: center;
+    padding: 90px 12%;
+    background:
+        linear-gradient(
+            135deg,
+            #0b1120 0%,
+            #142b49 100%
+        );
+}
+
+.hero-content {
+    max-width: 780px;
+}
+
+.eyebrow {
+    color: #38a5ff;
+    letter-spacing: 3px;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: clamp(45px, 7vw, 75px);
+    line-height: 1.15;
+    margin-bottom: 15px;
+}
+
+.hero h2 {
+    color: #60b5ff;
+    font-size: clamp(22px, 3vw, 30px);
+    margin-bottom: 20px;
+}
+
+.intro {
+    color: #cbd5e1;
+    font-size: 18px;
+    max-width: 650px;
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+
+/* =========================================
+   BUTTONS
+========================================= */
+
+.btn {
+    display: inline-block;
+    padding: 12px 24px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.primary {
+    background: #1685d9;
+    color: white;
+    border: 1px solid #1685d9;
+}
+
+.primary:hover {
+    background: #0870bd;
+    border-color: #0870bd;
+}
+
+.secondary {
+    border: 1px solid #60b5ff;
+    color: #60b5ff;
+}
+
+.secondary:hover {
+    background: #60b5ff;
+    color: #0b1120;
+}
+
+
+/* =========================================
+   GENERAL SECTIONS
+========================================= */
+
+.section {
+    padding: 85px 12%;
+}
+
+.section h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.section-description {
+    color: #cbd5e1;
+    max-width: 850px;
+    margin-bottom: 30px;
+}
+
+
+/* =========================================
+   ABOUT SECTION
+========================================= */
+
+.about-highlights {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(200px, 1fr)
+    );
+    gap: 20px;
+    margin-top: 35px;
+}
+
+.highlight-card {
+    background: #142238;
+    padding: 25px;
+    border: 1px solid #293c57;
+    border-radius: 8px;
+}
+
+.highlight-card h3 {
+    color: #60b5ff;
+    margin-bottom: 10px;
+}
+
+.highlight-card p {
+    color: #f1f5f9;
+    margin-bottom: 8px;
+}
+
+.highlight-card span {
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+
+/* =========================================
+   PROJECT GRID
+========================================= */
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(280px, 1fr)
+    );
+    gap: 25px;
+    align-items: stretch;
+}
+
+.project-card {
+    background: #142238;
+    padding: 28px;
+    border: 1px solid #293c57;
+    border-radius: 8px;
+    transition: 0.3s ease;
+    min-width: 0;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    border-color: #38a5ff;
+}
+
+.project-card h3 {
+    color: #60b5ff;
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.project-card p {
+    color: #cbd5e1;
+    margin-bottom: 18px;
+}
+
+.project-type {
+    color: #38a5ff !important;
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+
+/* =========================================
+   FEATURED PROJECT
+========================================= */
+
+.featured-project {
+    grid-column: 1 / -1;
+    border-color: #287bb5;
+    background: linear-gradient(
+        135deg,
+        #142238,
+        #192f4a
+    );
+}
+
+.featured-project h3 {
+    font-size: 30px;
+}
+
+.subheading {
+    color: #60b5ff;
+    font-size: 17px;
+    margin: 28px 0 15px;
+}
+
+
+/* =========================================
+   AIRFOIL SIMULATION GALLERY
+========================================= */
+
+.simulation-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    margin: 30px 0;
+}
+
+.simulation-gallery figure {
+    min-width: 0;
+}
+
+.simulation-gallery img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+    border: 1px solid #38516d;
+    background: #0b1120;
+}
+
+.simulation-gallery figcaption {
+    color: #94a3b8;
+    font-size: 13px;
+    line-height: 1.6;
+    margin-top: 10px;
+}
+
+
+/* =========================================
+   PROJECT DETAILS
+========================================= */
+
+.project-details {
+    padding-left: 22px;
+    margin-bottom: 20px;
+    color: #cbd5e1;
+}
+
+.project-details li {
+    margin-bottom: 8px;
+}
+
+
+/* =========================================
+   SIMULATION RESULTS
+========================================= */
+
+.results-grid {
+    display: grid;
+    grid-template-columns: repeat(
+        4,
+        minmax(0, 1fr)
+    );
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.result-box {
+    background: #0e192b;
+    border: 1px solid #293c57;
+    border-radius: 6px;
+    padding: 18px 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.result-label {
+    color: #60b5ff;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.result-box strong {
+    color: white;
+    font-size: 25px;
+}
+
+.result-box > span:last-child {
+    color: #94a3b8;
+    font-size: 12px;
+}
+
+.results-note {
+    color: #94a3b8 !important;
+    font-size: 13px;
+    font-style: italic;
+    margin-top: 15px;
+}
+
+
+/* =========================================
+   PROJECT FOOTER
+========================================= */
+
+.project-footer {
+    border-top: 1px solid #293c57;
+    padding-top: 20px;
+    margin-top: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.project-footer span {
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+.project-link {
+    display: inline-block;
+    color: #60b5ff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.project-link:hover {
+    color: white;
+}
+
+
+/* =========================================
+   SKILLS
+========================================= */
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(170px, 1fr)
+    );
+    gap: 15px;
+}
+
+.skills-grid div {
+    background: #142238;
+    border: 1px solid #293c57;
+    padding: 18px;
+    border-radius: 5px;
+    text-align: center;
+    color: #60b5ff;
+    transition: 0.3s ease;
+}
+
+.skills-grid div:hover {
+    border-color: #38a5ff;
+    background: #192f4a;
+}
+
+
+/* =========================================
+   EXPERIENCE
+========================================= */
+
+.experience-card {
+    background: #142238;
+    padding: 30px;
+    border: 1px solid #293c57;
+    border-radius: 8px;
+    max-width: 850px;
+}
+
+.experience-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.experience-heading h3 {
+    color: #60b5ff;
+    font-size: 23px;
+}
+
+.experience-heading p {
+    color: #cbd5e1;
+}
+
+.experience-date {
+    color: #94a3b8;
+    font-size: 14px;
+}
+
+
+/* =========================================
+   RESUME AND CONTACT
+========================================= */
+
+.contact-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #101a2d;
+    color: #94a3b8;
+    border-top: 1px solid #24334a;
+    font-size: 14px;
+}
+
+
+/* =========================================
+   RESPONSIVE / TABLET
+========================================= */
+
+@media (max-width: 900px) {
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .section {
+        padding: 70px 8%;
+    }
+
+    .hero {
+        padding: 80px 8%;
+    }
+
+    .results-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* =========================================
+   RESPONSIVE / MOBILE
+========================================= */
+
+@media (max-width: 650px) {
+
+    header {
+        padding: 18px 6%;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px 18px;
+    }
+
+    .nav-links a {
+        font-size: 13px;
+    }
+
+    .hero {
+        min-height: 65vh;
+        padding: 65px 7%;
+    }
+
+    .hero h1 {
+        font-size: 45px;
+    }
+
+    .hero h2 {
+        font-size: 23px;
+    }
+
+    .intro {
+        font-size: 16px;
+    }
+
+    .section {
+        padding: 60px 7%;
+    }
+
+    .section h2 {
+        font-size: 30px;
+    }
+
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .featured-project {
+        grid-column: auto;
+    }
+
+    .featured-project h3 {
+        font-size: 25px;
+    }
+
+    .simulation-gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .results-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .project-footer {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .experience-heading {
+        flex-direction: column;
+    }
+
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .results-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .btn {
+        padding: 10px 16px;
+    }
+
+}
