@@ -1,0 +1,5 @@
+.venv/
+.venv-ocp/
+__pycache__/
+*.pyc
+output/
