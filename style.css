@@ -640,19 +640,20 @@ footer {
 }
 
 /* STEP Engineering Drawing Gallery */
-.project-card .simulation-gallery {
+/* STEP Engineering Drawing Gallery */
+.step-gallery {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 16px;
     margin-top: 20px;
 }
 
-.project-card .simulation-gallery figure {
+.step-gallery figure {
     margin: 0;
     min-width: 0;
 }
 
-.project-card .simulation-gallery img {
+.step-gallery img {
     width: 100%;
     height: 220px;
     object-fit: contain;
@@ -661,24 +662,25 @@ footer {
     border-radius: 6px;
 }
 
-.project-card .simulation-gallery figcaption {
+.step-gallery figcaption {
     text-align: center;
     margin-top: 8px;
 }
 
-/* Smaller screens */
+/* Tablet */
 @media (max-width: 700px) {
-    .project-card .simulation-gallery {
+    .step-gallery {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
-    .project-card .simulation-gallery img {
+    .step-gallery img {
         height: 170px;
     }
 }
 
+/* Mobile */
 @media (max-width: 450px) {
-    .project-card .simulation-gallery {
+    .step-gallery {
         grid-template-columns: 1fr;
     }
 }
